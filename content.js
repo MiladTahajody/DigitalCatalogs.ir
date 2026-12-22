@@ -2,14 +2,15 @@
 // زبان انگلیسی اختیاری است: برای حذف کامل آن، کلیدهای en را از داده‌ها پاک کنید.
 // برای دریافت منو از Google Sheets، لینک CSV منتشرشده را در sheetUrl قرار دهید.
 window.CAFE_CONTENT = {
-  sheetUrl: "", // نمونه: https://docs.google.com/spreadsheets/d/e/PUBLISHED_ID/pub?output=csv
+  sheetUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQyV11Wi1fhHiMD2tR7eqh4iIQuQeiGfScaNmxpKq8xtuYN-qRPR_4JIKdd5GnhVFotCI4mHD95x9r3/pubhtml",
+  // نمونه: https://docs.google.com/spreadsheets/d/e/PUBLISHED_ID/pub?output=csv
 
   brand: {
     name: { fa: "کافه نارون", en: "NARVAN CAFÉ" },
     tagline: { fa: "قهوه‌ای برای مکث", en: "A little pause, well brewed." },
-    logo: "assets/logo.svg", // مسیر فایل لوگوی SVG را جایگزین کنید.
+    logo: "assets/logo.svg",
     telegramUrl: "https://t.me/milad_tahajody",
-    phone: "+989125708694", // شماره نمونه؛ با شماره کافه عوض شود.
+    phone: "+989125708694", 
     hours: { fa: "هر روز ۸ صبح تا ۱۱ شب", en: "Daily 8 am to 11 pm" }
   },
 
