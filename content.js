@@ -2,7 +2,7 @@
 // زبان انگلیسی اختیاری است: برای حذف کامل آن، کلیدهای en را از داده‌ها پاک کنید.
 // برای دریافت منو از Google Sheets، لینک CSV منتشرشده را در sheetUrl قرار دهید.
 window.CAFE_CONTENT = {
-  sheetUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQyV11Wi1fhHiMD2tR7eqh4iIQuQeiGfScaNmxpKq8xtuYN-qRPR_4JIKdd5GnhVFotCI4mHD95x9r3/pubhtml",
+  sheetUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQyV11Wi1fhHiMD2tR7eqh4iIQuQeiGfScaNmxpKq8xtuYN-qRPR_4JIKdd5GnhVFotCI4mHD95x9r3/pub?output=csv",
   // نمونه: https://docs.google.com/spreadsheets/d/e/PUBLISHED_ID/pub?output=csv
 
   brand: {
